@@ -1,0 +1,8 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: ecommerce-config
+data:
+  APP_NAME: "E-Commerce Application"
+  APP_ENV: "development"
+  LOG_LEVEL: "info"
